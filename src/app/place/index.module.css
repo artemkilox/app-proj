@@ -1,0 +1,108 @@
+.page{
+    height: 100vh;
+    width: 100vw;
+    padding: 0 70px;
+    display: flex;
+    flex-direction: column;
+}
+.pageTitle{
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 52px;
+    font-family: NTSomic;
+    font-weight: bold;
+}
+.pageControls{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.pageControl{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #24282B;
+}
+.sliderCont{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.slider{
+    width: 1688px;
+    height: 832px;
+    overflow: hidden;
+}
+.sliderTrack{
+    display: flex;
+    margin-left: 0;
+    transition: .2s;
+}
+.slide{
+    width: 1688px;
+    height: 832px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: baseline;
+}
+.col{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    width: 618px;
+}
+.row{
+    height: 100%;
+    padding: 40px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #DFDDCC;
+    color: #16181A;
+}
+.lastRow{
+    padding: 40px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    background: #DFDDCC;
+    color: #16181A;
+}
+.lastGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 20px;
+}
+.title{
+    font-family: NTSomic;
+    font-weight: bold;
+    font-size: 28px;
+}
+.desc{
+    font-size: 24px;
+    font-weight: 400;
+}
+.underText{
+    font-size: 20px;
+    font-weight: 400;
+}
+.ital{
+    font-size: 22px;
+    font-style: italic;
+    font-weight: bold;
+}

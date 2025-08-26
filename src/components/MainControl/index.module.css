@@ -1,0 +1,32 @@
+.cont{
+    display: flex;
+    width: 120px;
+    height: 60px;
+    justify-content: space-between;
+    position: relative;
+    align-items: center;
+    background: #F7F6EF;
+    padding: 8px 12px;
+    border-radius: 100px;
+    transition: .2s;
+}
+.svgCont{
+    transition: .2s;
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.svg{
+
+}
+.title{
+    position: absolute;
+    transition: .2s;
+    font-weight: 500;
+    font-size: 16px;
+}

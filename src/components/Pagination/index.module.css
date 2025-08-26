@@ -1,0 +1,38 @@
+.pagination{
+    position: relative;
+    width: 42px;
+    height: 720px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.line{
+    position: absolute;
+    width: 2px;
+    height: 720px;
+    transition: .2s;
+}
+.dots{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    height: 720px;
+    justify-content: space-between;
+}
+.dot{
+    height: 42px;
+    width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    transition: .2s;
+}
+.dotCenter{
+    transition: .2s;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    border: 7px solid #fff;
+}

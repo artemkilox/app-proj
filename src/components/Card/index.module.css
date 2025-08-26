@@ -1,0 +1,36 @@
+.card{
+    width: 430px;
+    height: 240px;
+    border-radius: 16px;
+    background: #DFDDCC;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.cardIcons{
+    display: flex;
+    gap: 20px;
+}
+.desc{
+
+}
+.descItem{
+    font-family: NTSomic;
+    font-size: 22px;
+    line-height: 30px;
+    color: #000000;
+    font-weight: bold;
+}
+.activeCard{
+    background: #979062;
+}
+.activeCard .descItem{
+    color: #fff;
+}
+.activeCard .svgCont svg path{
+    fill: #fff;
+}
+.activeCard .svgCont svg rect{
+    stroke: #fff;
+}
